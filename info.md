@@ -9,7 +9,7 @@ permalink: /info/
 </nav>
 
 <p>Dottore di ricerca in scienze dell'educazione, progettista sociale.</p>
-<p>Ambiti di ricerca: filosofia dell'educazione, intelligenza artificiale e relazioni umane, ricerca letteraria.</p>
+<p>Ambiti di ricerca: filosofia dell'educazione, antropologia filosofica, ricerca letteraria.</p>
 
 <p>Il sito è generato in HTML statico tramite Jekyll per garantire rapidità di caricamento, minima impronta energetica e leggibilità nel tempo.</p>
 <p>
