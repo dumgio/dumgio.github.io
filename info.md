@@ -8,6 +8,8 @@ permalink: /info/
   <a href="{{ '/' | relative_url }}">‹ Indietro</a>
 </nav>
 
+<p>Dottore di ricerca in scienze dell'educazione, progettista sociale.</p>
+
 <p>Il sito è generato in HTML statico tramite Jekyll per garantire rapidità di caricamento, minima impronta energetica e leggibilità nel tempo.</p>
 <p>
   Non vengono utilizzati cookie, script di tracciamento o sistemi di web analytics.
