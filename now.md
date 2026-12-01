@@ -12,7 +12,7 @@ Oltre alle attività ordinarie, in questo periodo sto dedicando tempo a:
 
 * **Studio:** Python e le sue applicazioni.
 * **Ricerca:** l’impatto pedagogico e le implicazioni etiche dell’Intelligenza Artificiale nelle relazioni umane.
-* **Lettura:** <del>_La via dei re_ di Brandon Sanderson</del> _Il conte di Montecristo_ di Dumas.
+* **Lettura:** <del>_La via dei re_ di Brandon Sanderson</del> _Il conte di Montecristo_ di Alexandre Dumas.
 
 ---
 
