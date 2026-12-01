@@ -3,7 +3,7 @@ layout: default
 ---
 
 <nav class="page-back-nav">
-  <a href="{{ '/' | relative_url }}">‹ Indietro</a>
+  <a href="{{ '/' | relative_url }}">‹ indietro</a>
 </nav>
 
 <article class="post-container">
@@ -20,11 +20,11 @@ layout: default
 
   <footer class="post-footer">
     <div class="share-section">
-      <p class="share-label">Condividi questo appunto:</p>
+      <p class="share-label">condividi questo appunto:</p>
       <div class="share-links">
-        <a href="https://wa.me/?text={{ page.title | url_encode }}%20{{ site.url }}{{ page.url | url_encode }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ site.url }}{{ page.url | url_encode }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <button onclick="copyLink()" id="copy-btn">Copia Link</button>
+        <a href="https://wa.me/?text={{ page.title | url_encode }}%20{{ site.url }}{{ page.url | url_encode }}" target="_blank" rel="noopener noreferrer">whatsapp</a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ site.url }}{{ page.url | url_encode }}" target="_blank" rel="noopener noreferrer">linkedin</a>
+        <button onclick="copyLink()" id="copy-btn">copia link</button>
       </div>
     </div>
   </footer>
@@ -35,8 +35,8 @@ function copyLink() {
   const url = window.location.href;
   navigator.clipboard.writeText(url).then(() => {
     const btn = document.getElementById('copy-btn');
-    btn.innerText = 'Link copiato';
-    setTimeout(() => { btn.innerText = 'Copia Link'; }, 2000);
+    btn.innerText = 'link copiato';
+    setTimeout(() => { btn.innerText = 'copia link'; }, 2000);
   });
 }
 </script>

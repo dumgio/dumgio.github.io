@@ -14,12 +14,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
     {% seo %}
+    {% feed_meta %}
     <link rel="icon" type="image/jpeg" href="{{ '/profile.jpg' | relative_url }}">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
-    
+    <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
     <script type="application/ld+json">
@@ -93,16 +91,14 @@
     <footer>
         <p>&copy; {{ "now" | date: "%Y" }} {{ site.author }}</p>
         <nav>
-            <a href="{{ '/info/' | relative_url }}">Info</a>
-            <a href="{{ '/now/' | relative_url }}">Now</a>
-            <a href="mailto:{{ site.email | default: 'mail@giod.it' }}">Email</a>
-            <a href="https://www.linkedin.com/in/dumgio/">LinkedIn</a>
-            <a href="https://scholar.google.com/citations?user=lpBSylMAAAAJ&hl=it">Scholar</a>
-            <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+            <a href="{{ '/info/' | relative_url }}">info</a>
+            <a href="{{ '/now/' | relative_url }}">now</a>
+            <a href="mailto:{{ site.email | default: 'mail@giod.it' }}">email</a>
+            <a href="https://www.linkedin.com/in/dumgio/">linkedin</a>
+            <a href="https://scholar.google.com/citations?user=lpBSylMAAAAJ&hl=it">scholar</a>
+            <a href="{{ '/feed.xml' | relative_url }}">rss</a>
         </nav>
     </footer>
-
-    <script src="//instant.page/5.2.0" type="module" integrity="sha384-jnZyxPjiipS0NFM9FA32iIhmxIP5WlrQp457D2u9Lzme3/mSYkXG9K5Qms9vuuXE"></script>
 
 </body>
 </html>

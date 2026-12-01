@@ -5,7 +5,7 @@ permalink: /info/
 ---
 
 <nav class="page-back-nav">
-  <a href="{{ '/' | relative_url }}">‹ Indietro</a>
+  <a href="{{ '/' | relative_url }}">‹ indietro</a>
 </nav>
 
 <p>Dottore di ricerca in scienze dell'educazione, progettista sociale.</p>

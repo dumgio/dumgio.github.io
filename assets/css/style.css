@@ -49,7 +49,6 @@ body.dark-theme {
   --copyright-color: hsl(0deg, 0%, 60%);
   --primary: #13D494;
   -webkit-font-smoothing: subpixel-antialiased;
-  letter-spacing: 0.01rem;
 }
 
 body.light-theme {
@@ -60,7 +59,6 @@ body.light-theme {
   --copyright-color: hsl(0deg, 0%, 35%);
   --primary: #10B77F;
   -webkit-font-smoothing: antialiased;
-  letter-spacing: 0;
 }
 
 #theme-toggle {
@@ -208,10 +206,6 @@ header h1 span.cursor {
   margin-bottom: 2rem;
 }
 
-.altro-list {
-  margin-top: 1rem;
-}
-
 .page-note {
   color: var(--copyright-color);
 }
@@ -280,47 +274,6 @@ header h1 span.cursor {
   cursor: pointer;
 }
 
-.archive-item {
-  display: flex;
-  align-items: baseline;
-  margin-bottom: 0.8rem;
-}
-
-.archive-date {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 0.9rem;
-  color: var(--grey);
-  margin-right: 1.5rem;
-  min-width: 95px;
-  flex-shrink: 0;
-}
-
-.post-link {
-  font-weight: 400;
-  text-decoration: none;
-}
-
-.post-link:hover {
-  text-decoration: underline;
-  text-decoration-thickness: 0.1ex;
-  text-underline-offset: 0.3ex;
-}
-
-.archive-empty {
-  opacity: 0.6;
-}
-
-@media (max-width: 480px) {
-  .archive-item {
-    flex-direction: column;
-    margin-bottom: 1.2rem;
-  }
-  .archive-date {
-    margin-bottom: 0.2rem;
-    min-width: auto;
-  }
-}
-
 .hero-intro {
   font-family: var(--body-font);
   font-size: 1.25rem;
@@ -338,12 +291,10 @@ header h1 span.cursor {
 
 h2 {
   font-family: var(--heading-font);
-  font-size: 1.4rem;
+  font-size: 1.2rem;
   font-weight: 700;
   margin-top: 4rem;
   margin-bottom: 1.5rem;
-  border-top: 1px solid var(--grey);
-  padding-top: 1.5rem;
 }
 
 p {
@@ -360,6 +311,11 @@ a {
 
 a:hover {
   opacity: 0.7;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--bg-color);
 }
 
 ul {
@@ -382,18 +338,19 @@ li {
 .post-date {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.9rem;
-  color: var(--grey);
+  color: var(--copyright-color);
   flex-shrink: 0;
 }
 
 /* Transizione pulita per i titoli degli appunti */
 .post-item a {
   text-decoration: none;
-  transition: opacity 0.2s ease;
 }
 
 .post-item a:hover {
-  opacity: 0.7;
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 footer {

@@ -5,7 +5,7 @@ permalink: /now/
 ---
 
 <nav class="page-back-nav">
-  <a href="{{ '/' | relative_url }}">‹ Indietro</a>
+  <a href="{{ '/' | relative_url }}">‹ indietro</a>
 </nav>
 
 Oltre alle attività ordinarie, in questo periodo sto dedicando tempo a:
